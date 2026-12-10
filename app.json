@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Diário de Humor",
+    "slug": "diario-humor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android"],
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Permita que o Diário de Humor use o Face ID para proteger seus registros."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#6366F1"
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.seudominio.diariohumor"
+    },
+    "android": {
+      "package": "com.seudominio.diariohumor",
+      "adaptiveIcon": {
+        "backgroundColor": "#6366F1"
+      }
+    }
+  }
+}
